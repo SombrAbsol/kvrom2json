@@ -22,7 +22,7 @@ CPPFLAGS := -I $(HEADER_DIR)
 LDFLAGS   = $(if $(filter 1,$(STATIC)),-static)
 
 ifeq ($(OS),Windows_NT)
-LDLIBS := -lzs
+LDLIBS := -lz
 else
 LDLIBS := -lz
 endif
